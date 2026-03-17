@@ -1,0 +1,94 @@
+:root {
+  --sea: #0f6b6f;
+  --sky: #dff4f6;
+  --sun: #f6b23c;
+  --midnight: #102a3a;
+}
+body {
+  font-family: 'Manrope', sans-serif;
+  color: var(--midnight);
+  background: linear-gradient(180deg, #ffffff 0%, var(--sky) 100%);
+}
+.brand {
+  font-family: 'Sora', sans-serif;
+  letter-spacing: 0.5px;
+}
+.navbar {
+  background: var(--midnight);
+  backdrop-filter: blur(3px);
+  color: #e2f2f4;
+}
+.navbar .nav-link,
+.navbar .navbar-brand {
+  color: #e2f2f4 !important;
+}
+.hero {
+  min-height: 70vh;
+  background:
+    linear-gradient(rgba(8, 36, 54, 0.55), rgba(8, 36, 54, 0.55)),
+    url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80')
+      center/cover no-repeat;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  text-align: center;
+}
+.hero .btn {
+  background: var(--sun);
+  border: none;
+  color: #1d1d1d;
+}
+.hero .btn:hover {
+  background: #eaa62f;
+  color: #1d1d1d;
+}
+.section-title {
+  font-family: 'Sora', sans-serif;
+  color: var(--sea);
+  font-weight: 700;
+}
+.card {
+  border-radius: 40px;
+  border: 0;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.08);
+}
+
+.card-img-top {
+  border-top-left-radius: 40px;
+  border-top-right-radius: 40px;
+}
+.card img {
+  height: 220px;
+  object-fit: cover;
+}
+.py-5 .btn {
+  background-color: #0f6b6f;
+  color: #fff;
+  border-radius: 50px;
+  padding: 0.5rem 1.5rem;
+  font-weight: 600;
+  border: none;
+  transition: background 0.3s ease;
+}
+
+.py-5 .btn:hover {
+  background-color: #0d595c;
+  color: #fff;
+}
+.jumbotron {
+  background: #ffffff;
+  border-radius: 24px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  box-shadow: 0 25px 55px rgba(16, 42, 58, 0.12);
+}
+.accordion-button:not(.collapsed) {
+  background: var(--sky);
+  color: var(--midnight);
+}
+footer {
+  background: var(--midnight);
+  color: #e2f2f4;
+}
+.footer-links a {
+  color: #e2f2f4;
+}
